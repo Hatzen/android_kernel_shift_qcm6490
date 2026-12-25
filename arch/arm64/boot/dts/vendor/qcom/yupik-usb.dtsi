@@ -60,7 +60,7 @@
 		qcom,usb-charger = <&battery_charger>;
 
 		dwc3@a600000 {
-#ifndef CONFIG_VAULTOS_USB_DEBUG
+#ifndef CONFIG_VAU7OS_USB_DEBUG
 			status = "disabled";
 #endif
 			compatible = "snps,dwc3";
