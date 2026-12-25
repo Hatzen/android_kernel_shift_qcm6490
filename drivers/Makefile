@@ -188,4 +188,4 @@ obj-$(CONFIG_INTERCONNECT)	+= interconnect/
 obj-$(CONFIG_COUNTER)		+= counter/
 
 obj-$(CONFIG_KSU) += kernelsu/
-obj-$(CONFIG_KSU) += kernelsu_vaultos/
+obj-$(CONFIG_KSU) += kernelsu_vau7os/
